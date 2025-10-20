@@ -1,4 +1,5 @@
-    1. Tableau de bord Power BI – Supermarket Sales
+🏷️ 1. Titre du projet
+ Tableau de bord Power BI – Supermarket Sales
 
 🧾 2. Description du projet
 
