@@ -1,7 +1,8 @@
-🏷️ 1. Titre du projet
+🏷️ 1. Titre du projet 
+
  Tableau de bord Power BI – Supermarket Sales
 
-🧾 2. Description du projet
+🧾 2. Description du projet 
 
 Un court paragraphe qui explique l’objectif du tableau de bord : analyser les ventes d’un supermarché, extraire des insights, apprendre Power BI, etc.
 
